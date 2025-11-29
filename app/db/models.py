@@ -19,13 +19,4 @@ class Flight(Base):
     seats_available = Column(Integer, nullable=False)
     flight_date = Column(String, nullable=False)
     
-from sqlalchemy import Column, Integer, String
-from app.db.base import Base
 
-class Airport(Base):
-    __tablename__ = "airports"
-
-    id = Column(Integer, primary_key=True, index=True)
-    code = Column(String, unique=True, index=True)     # e.g. HYD, BLR
-    city = Column(String, nullable=False)
-    airport_name = Column(String, nullable=True)
